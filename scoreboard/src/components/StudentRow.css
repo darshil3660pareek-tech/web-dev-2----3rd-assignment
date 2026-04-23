@@ -1,0 +1,114 @@
+.student-row {
+  animation: rowIn 0.35s ease both;
+  transition: background 0.15s;
+}
+
+.student-row:hover {
+  background: var(--cream);
+}
+
+.student-row td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.td-index {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1rem;
+  color: var(--muted);
+  width: 48px;
+}
+
+.td-name {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.td-score {
+  width: 100px;
+}
+
+.score-display {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+
+.score-input {
+  width: 72px;
+  padding: 6px 10px;
+  border: 2px solid var(--ink);
+  background: white;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  color: var(--ink);
+  outline: none;
+  border-radius: 0;
+}
+
+.score-input:focus {
+  border-color: var(--accent);
+}
+
+.td-status { width: 90px; }
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+
+.badge-pass {
+  background: var(--pass-bg);
+  color: var(--pass);
+}
+
+.badge-fail {
+  background: var(--fail-bg);
+  color: var(--fail);
+}
+
+.td-action { width: 120px; }
+
+.action-group {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  padding: 6px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+  border-radius: 2px;
+}
+
+.btn:active { transform: scale(0.97); }
+
+.btn-edit {
+  background: var(--ink);
+  color: var(--paper);
+}
+.btn-edit:hover { background: #2a2824; }
+
+.btn-save {
+  background: var(--pass);
+  color: white;
+}
+.btn-save:hover { background: #235f3d; }
+
+.btn-cancel {
+  background: var(--cream);
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+.btn-cancel:hover { background: var(--border); }

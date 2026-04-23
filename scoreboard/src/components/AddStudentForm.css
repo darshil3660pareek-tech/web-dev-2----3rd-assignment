@@ -1,0 +1,100 @@
+.form-section {
+  margin-top: 40px;
+  background: white;
+  border: 1px solid var(--border);
+  animation: slideDown 0.5s 0.1s ease both;
+}
+
+.form-header {
+  background: var(--ink);
+  padding: 10px 16px;
+}
+
+.form-tag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--paper);
+}
+
+.add-form {
+  padding: 20px 16px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.form-group-score {
+  flex: 0 0 130px;
+  min-width: 100px;
+}
+
+.form-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.form-input {
+  padding: 10px 14px;
+  border: 1.5px solid var(--border);
+  background: var(--paper);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.15s;
+  border-radius: 0;
+  appearance: none;
+  -moz-appearance: textfield;
+}
+
+.form-input:focus {
+  border-color: var(--ink);
+  background: white;
+}
+
+.form-input::placeholder {
+  color: var(--border);
+}
+
+.btn-add {
+  padding: 10px 24px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+  white-space: nowrap;
+  border-radius: 0;
+  align-self: flex-end;
+}
+
+.btn-add:hover { background: #bf3e1f; }
+.btn-add:active { transform: scale(0.97); }
+
+.form-error {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: var(--fail);
+  font-weight: 500;
+}
